@@ -32,7 +32,8 @@ export default function UserInfoForm({ formData, setFormData, onNext }: UserInfo
     
   return (
     <form onSubmit={handleSubmit} className="space-y-5">
-    <h2 className="text-2xl font-semibold text-indigo-700 mb-4 text-center">Medical Enquiry AI Form</h2>
+      <h2 className="text-2xl font-semibold text-black-700 mb-4 text-center">Medical Enquiry AI Form</h2>
+      
       <div>
         <label htmlFor="fullname" className="block text-sm font-medium text-gray-700 mb-1">
           Full Name:
@@ -44,10 +45,10 @@ export default function UserInfoForm({ formData, setFormData, onNext }: UserInfo
           required
           value={formData.fullname}
           onChange={handleChange}
-          className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
         />
       </div>
-
+      
       <div>
         <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-1">
           Email Address:
@@ -59,10 +60,10 @@ export default function UserInfoForm({ formData, setFormData, onNext }: UserInfo
           required
           value={formData.email}
           onChange={handleChange}
-          className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
         />
       </div>
-
+      
       <div>
         <label htmlFor="phonenumber" className="block text-sm font-medium text-gray-700 mb-1">
           Phone Number:
@@ -73,10 +74,10 @@ export default function UserInfoForm({ formData, setFormData, onNext }: UserInfo
           name="phonenumber"
           value={formData.phonenumber || ''}
           onChange={handleChange}
-          className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
         />
       </div>
-
+      
       <div>
         <label htmlFor="enquiryType" className="block text-sm font-medium text-gray-700 mb-1">
           Choose enquiry type:
@@ -87,7 +88,7 @@ export default function UserInfoForm({ formData, setFormData, onNext }: UserInfo
           required
           value={formData.enquiryType}
           onChange={handleChange}
-          className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
         >
           <option value="">Select one</option>
           <option value="doctor">See a Doctor</option>
@@ -95,13 +96,14 @@ export default function UserInfoForm({ formData, setFormData, onNext }: UserInfo
           <option value="other">Other</option>
         </select>
       </div>
-
+      
       <button
         type="submit"
-        className="w-full bg-indigo-600 text-white py-2 rounded-md font-semibold hover:bg-indigo-700 transition"
+        className="w-full bg-green-600 text-white py-2 rounded-md font-semibold hover:bg-green-700 transition"
       >
         Next
       </button>
+      
       <p className="text-center text-gray-400 text-xs mt-4">Powered by AI</p>
     </form>
   );

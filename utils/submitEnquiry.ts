@@ -55,12 +55,14 @@ async function submitEnquiry(formData: FormData): Promise<{ success: boolean; me
     return {
       success: true,
       message: data.message || "Enquiry submitted successfully!",
-      aiResponse: data.aiResponse,  // Assuming the API returns an AI response
+      aiResponse: data.aiResponse, 
     };
 
   } catch (error) {
     return { success: false, message: (error as Error).message || "Network error" };
   }
 }
+
+
 
 export default submitEnquiry;

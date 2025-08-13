@@ -25,7 +25,7 @@ export default function DentistStep({ formData, setFormData, onBack, onNext, sub
 
   return (
     <form onSubmit={handleSubmit} className="space-y-5">
-      <h2 className="text-2xl font-semibold text-indigo-700 mb-4 text-center">Dentist Enquiry</h2>
+      <h2 className="text-2xl font-semibold text-black-700 mb-4 text-center">Dentist Enquiry</h2>
 
       <div>
         <label htmlFor="reasonForVisit" className="block text-sm font-medium text-gray-700 mb-1">
@@ -94,7 +94,7 @@ export default function DentistStep({ formData, setFormData, onBack, onNext, sub
 
         <button
           type="submit"
-          className="bg-indigo-600 text-white py-2 px-6 rounded hover:bg-indigo-700 transition"
+          className="bg-green-600 text-white py-2 px-6 rounded hover:bg-green-700 transition"
         >
           {submitButtonText}
         </button>
